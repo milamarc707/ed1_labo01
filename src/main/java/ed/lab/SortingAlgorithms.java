@@ -13,7 +13,7 @@ public class SortingAlgorithms {
 
     public static <T extends Comparable<T>> void randomPivotQuickSort(T[] array) {
         quickSortRandom(array, 0, array.length - 1);
-    }
+    }//HAHAHA
 
     private static <T extends Comparable<T>> void quickSortHigh(T[] arr, int low, int high) {
         if (low < high) {
