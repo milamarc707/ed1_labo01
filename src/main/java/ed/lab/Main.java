@@ -26,7 +26,7 @@ public class Main {
             array[i] =  random.nextInt(length);
         }
         return array;
-    }; // Reemplácelo por una función lambda
+    }; // Reemplácelo por una función lambda.
 
     private static final QuickSort<Integer> highPivotQuickSort = SortingAlgorithms::highPivotQuickSort;
 
